@@ -1,0 +1,24 @@
+# Search engines and AI assistants are welcome to read and quote this site.
+User-agent: *
+Allow: /
+Disallow: /_originals/
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.example.ae/sitemap.xml
