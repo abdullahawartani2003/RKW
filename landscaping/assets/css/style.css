@@ -761,7 +761,7 @@ body.is-leaving { animation: pageOut .26s ease forwards; } /* an animation, beca
 
 /* Proof strip: on narrow screens items stack, so drop the dot separators */
 @media (max-width: 699px) {
-  .proof ul { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; padding-top: 18px; padding-bottom: 18px; }
+  .proof ul { display: grid; grid-template-columns: 1fr; gap: 8px; padding-top: 18px; padding-bottom: 18px; text-align: center; }
   .proof li + li::before { display: none; }
   .proof li { padding: 2px 0; }
 }
