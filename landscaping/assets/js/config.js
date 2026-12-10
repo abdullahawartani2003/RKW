@@ -11,11 +11,11 @@ window.SITE = {
   tagline: { en: "Roots of Quality", ar: "جذور الجودة" },   // under the logo in the footer and in the structured data
   phone: "+971 52 616 8481",          // shown on the site
   whatsapp: "971526168481",           // digits only, no + or spaces (used for wa.me links)
-  email: "hello@example.ae",
+  email: "info@rkw.ae",
   area: { en: "Business Bay, Dubai", ar: "الخليج التجاري، دبي" },   // shown in the footer and on the contact page
   // Used in the page <head> tags and structured data. If you change these, also update the
   // matching values written in the HTML <head> of each page, sitemap.xml, robots.txt and llms.txt.
-  domain: "https://www.example.ae",
+  domain: "https://www.rkw.ae",
   street: { en: "Tamani Arts Building, Al Asayel Street", ar: "مبنى تماني آرتس، شارع الأصايل" },
   // Map link and embed on the contact page (search for the address, so no coordinates are needed)
   map: "https://www.google.com/maps/search/?api=1&query=Tamani+Arts+Building%2C+Al+Asayel+Street%2C+Business+Bay%2C+Dubai",
@@ -25,9 +25,9 @@ window.SITE = {
   year: new Date().getFullYear(),
 
   social: {
-    instagram: "https://instagram.com/",
-    tiktok: "https://tiktok.com/",
-    facebook: "https://facebook.com/",
+    instagram: "https://www.instagram.com/rkw.landscaping/",
+    tiktok: "https://www.tiktok.com/@rkw.landscaping",
+    facebook: "https://www.facebook.com/share/1FR3NgczYq/",
   },
 
   // ---- Communities (footer "Areas we serve", contact form, structured data) ----

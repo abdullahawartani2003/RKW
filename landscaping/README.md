@@ -30,7 +30,7 @@ python3 -m http.server 8080
 ## First things to replace
 
 1. **Brand name**: RKW Luxury (Arabic: آر كي دبليو لاكشري), tagline "Roots of Quality" / "جذور الجودة". Set in `config.js` (`brand`, `brandAr`, `tagline`) and written in each page `<head>`. Logo files in `assets/img/`: `logo.png` / `logo.webp` (full logo, transparent), `logo-icon.png` (mascot, 512×512), `favicon-32.png`, `apple-touch-icon.png`, `og-image.jpg` (1200×630). The original is `logo-original.png`.
-2. **Domain**: find and replace `https://www.example.ae` with your real domain (meta tags, sitemap.xml, robots.txt).
+2. **Domain**: find and replace `https://www.rkw.ae` with your real domain (meta tags, sitemap.xml, robots.txt).
 3. **Contact details**: `phone`, `whatsapp` (digits only, e.g. `971501234567`), `email`, `area` and `hours` in `config.js`. Also update `telephone` / `email` in the JSON-LD block at the top of `index.html` and `ar/index.html`.
 4. **Stats**: `stats.projects` and `stats.rating` in `config.js`.
 5. **Other `[placeholders]`**: warranty periods on the process page. Search for `[` to find all of them.

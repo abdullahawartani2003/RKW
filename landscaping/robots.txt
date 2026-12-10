@@ -21,4 +21,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://www.example.ae/sitemap.xml
+Sitemap: https://www.rkw.ae/sitemap.xml

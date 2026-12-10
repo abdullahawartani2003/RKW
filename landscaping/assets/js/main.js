@@ -76,7 +76,7 @@
     header.className = "site-header";
     header.innerHTML =
       '<div class="wrap">' +
-        '<a class="logo" href="index.html"><img class="logo__icon" src="' + img + 'logo-icon.png?v=20261205a" alt="" width="40" height="40"><span class="logo__text" lang="en" dir="ltr">' + S.brand + "<small>Outdoor living · Dubai</small></span></a>" +
+        '<a class="logo" href="index.html"><img class="logo__icon" src="' + img + 'logo-icon.png?v=20261210b" alt="" width="40" height="40"><span class="logo__text" lang="en" dir="ltr">' + S.brand + "<small>Outdoor living · Dubai</small></span></a>" +
         '<nav class="nav" aria-label="' + (AR ? "القائمة الرئيسية" : "Main") + '"><ul>' + navItems() +
           '<li><a class="lang-toggle" href="' + otherLangPath() + '" hreflang="' + (AR ? "en" : "ar") + '" lang="' + (AR ? "en" : "ar") + '">' + T.toggle + "</a></li>" +
         "</ul></nav>" +
@@ -117,6 +117,7 @@
     var soc = Object.keys(S.social).map(function (k) {
       return '<a href="' + S.social[k] + '" target="_blank" rel="noopener" aria-label="' + k + '">' + (ico[k] || "") + "</a>";
     }).join("");
+    document.querySelectorAll("[data-socials]").forEach(function (el) { el.innerHTML = soc; }); // contact page icons
     footer.className = "site-footer";
     footer.innerHTML =
       '<div class="wrap"><div class="foot-grid">' +

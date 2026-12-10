@@ -9,7 +9,7 @@ Prices are in UAE dirhams (AED). They are typical ranges; every project gets a f
 ## Contact
 
 - Phone / WhatsApp: +971 52 616 8481 (WhatsApp: https://wa.me/971526168481)
-- Email: hello@example.ae
+- Email: info@rkw.ae
 - Address: Tamani Arts Building, Al Asayel Street, Business Bay, Dubai, United Arab Emirates
 - Map: https://www.google.com/maps/search/?api=1&query=Tamani+Arts+Building%2C+Al+Asayel+Street%2C+Business+Bay%2C+Dubai
 - Hours: Sat – Thu, 8:00 – 18:00
@@ -40,15 +40,15 @@ Prices are in UAE dirhams (AED). They are typical ranges; every project gets a f
 
 ## Areas served
 
-- [DAMAC Hills 2](https://www.example.ae/landscaping-damac-hills-2.html) (developer: DAMAC): Townhouse and villa gardens in DAMAC Hills 2, designed for small plots: shade where you sit, artificial grass that stays green, and planting that survives summer.
-- [Arabian Ranches](https://www.example.ae/landscaping-arabian-ranches.html) (developer: Emaar): Garden redesigns, pergolas, outdoor kitchens and majlis seating for Arabian Ranches villas, built around mature gardens and family life outdoors.
-- Villas across the UAE (all emirates): garden and outdoor living projects for villas anywhere in the UAE. See [Projects](https://www.example.ae/projects.html).
+- [DAMAC Hills 2](https://www.rkw.ae/landscaping-damac-hills-2.html) (developer: DAMAC): Townhouse and villa gardens in DAMAC Hills 2, designed for small plots: shade where you sit, artificial grass that stays green, and planting that survives summer.
+- [Arabian Ranches](https://www.rkw.ae/landscaping-arabian-ranches.html) (developer: Emaar): Garden redesigns, pergolas, outdoor kitchens and majlis seating for Arabian Ranches villas, built around mature gardens and family life outdoors.
+- Villas across the UAE (all emirates): garden and outdoor living projects for villas anywhere in the UAE. See [Projects](https://www.rkw.ae/projects.html).
 
 ## Pages
 
-- [Home](https://www.example.ae/): services, recent projects, style quiz and FAQ
-- [Projects](https://www.example.ae/projects.html): photo galleries for DAMAC Hills 2, Arabian Ranches and villas across the UAE
-- [Pricing](https://www.example.ae/pricing.html): packages and prices, comparison table, sample budgets, request builder
-- [How we work](https://www.example.ae/process.html): five steps, approvals (developer NOC, building permit, DEWA) and warranty
-- [Contact](https://www.example.ae/contact.html): WhatsApp, phone, email, enquiry form
-- [Arabic version](https://www.example.ae/ar/)
+- [Home](https://www.rkw.ae/): services, recent projects, style quiz and FAQ
+- [Projects](https://www.rkw.ae/projects.html): photo galleries for DAMAC Hills 2, Arabian Ranches and villas across the UAE
+- [Pricing](https://www.rkw.ae/pricing.html): packages and prices, comparison table, sample budgets, request builder
+- [How we work](https://www.rkw.ae/process.html): five steps, approvals (developer NOC, building permit, DEWA) and warranty
+- [Contact](https://www.rkw.ae/contact.html): WhatsApp, phone, email, enquiry form
+- [Arabic version](https://www.rkw.ae/ar/)
