@@ -1031,3 +1031,4 @@ html[lang="ar"] .site-header.is-solid .logo { font-size: 26px; }
 .hero__media video::-webkit-media-controls-overlay-play-button,
 .hero__media video::-webkit-media-controls-panel { display: none !important; -webkit-appearance: none; opacity: 0; }
 .hero__media video.is-blocked { visibility: hidden; }   /* the poster image on .hero__media shows instead */
+.split__img.split__img--wide img { aspect-ratio: 1168 / 880; }  /* show the whole photo, no crop */
