@@ -53,6 +53,6 @@ Prices are in UAE dirhams (AED). They are typical ranges; every project gets a f
 - [Home](https://www.rkw.ae/): services, recent projects, style quiz and FAQ
 - [Projects](https://www.rkw.ae/projects.html): photo galleries for DAMAC Hills 2, Arabian Ranches and villas across the UAE
 - [Pricing](https://www.rkw.ae/pricing.html): packages and prices, comparison table, sample budgets, request builder
-- [How we work](https://www.rkw.ae/process.html): five steps, approvals (developer NOC, building permit, DEWA) and warranty
+- [How we work](https://www.rkw.ae/process.html): five steps, approvals (developer NOC, building permit, DEWA)
 - [Contact](https://www.rkw.ae/contact.html): WhatsApp, phone, email, enquiry form
 - [Arabic version](https://www.rkw.ae/ar/)
